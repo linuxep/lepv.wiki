@@ -11,6 +11,6 @@
 
 6. run this Docker command:
 
-  `runDockerContainer.sh`
+  `./runDockerContainer.sh`
 
 it will launch the website at www.linuxep.com:8889
