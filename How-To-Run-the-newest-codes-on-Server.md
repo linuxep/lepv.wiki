@@ -9,7 +9,7 @@
 5. build the latest docker image for LEPV:
   `./buildDockerImage.sh`
 
-2. run this Docker command:
+6. run this Docker command:
 
   `runDockerContainer.sh`
 
