@@ -6,8 +6,11 @@
 
 4. run "docker ps" to see if there is any running Docker container with image as "mxu/lepv0.1", if yes, stop and remove the container.
 
+5. build the latest docker image for LEPV:
+  `./buildDockerImage.sh`
+
 2. run this Docker command:
 
-    `docker run -t -p 8889:8889 mxu/lepv0.1`
+  `runDockerContainer.sh`
 
 it will launch the website at www.linuxep.com:8889
